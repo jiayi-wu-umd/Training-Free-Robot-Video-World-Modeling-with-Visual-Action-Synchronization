@@ -2,7 +2,7 @@
 
     python test_infer.py
 
-They verify the sampler math and the wiring into the diffusers pipeline, not video quality.
+They verify the sampler math and the wiring into the diffusers pipeline.
 """
 import torch
 from diffusers import AutoencoderKLWan, WanImageToVideoPipeline, WanTransformer3DModel

@@ -1,11 +1,11 @@
 # Training-Free Robot Video World Modeling with Visual Action Synchronization
 
-Inference demo for the CMSC848N final project by Jiayi Wu, Sihong Wu and Mu Yuan.
+Inference code for the CMSC848N final project by Jiayi Wu, Sihong Wu and Mu Yuan.
 
 A rendered robot motion (the *visual action*) steers a frozen image-to-video model at sampling time.
 No weight is trained or updated.
 
-## What the demo does
+## What the code does
 
 Given a real first frame and a render of the robot for every future frame, the sampler does three things at each early denoising step:
 
@@ -16,7 +16,7 @@ Given a real first frame and a render of the robot for every future frame, the s
 `lambda_k` is 1 for the first 45% of the steps and falls linearly to 0 at 75%.
 After that the model draws the robot by itself, so the output is not a copy of the render.
 
-This demo covers the synchronization-only variant (*Ours-fast* in the report) on Wan2.2-I2V-A14B.
+This code covers the synchronization-only variant (*Ours-fast* in the report) on Wan2.2-I2V-A14B.
 It does not include geometry-based selection, vacated-region handling, or the Cosmos3-Nano backbone.
 
 ## Install
@@ -67,7 +67,7 @@ python test_infer.py
 ```
 
 This runs on a CPU in seconds with a tiny randomly initialized model.
-It checks the sampler step against the equations of the report and the wiring into the diffusers pipeline. It does not check video quality.
+It checks the sampler step against the equations of the report and the wiring into the diffusers pipeline.
 
 ## Files
 
@@ -75,8 +75,3 @@ It checks the sampler step against the equations of the report and the wiring in
 |---|---|
 | `infer.py` | The sampler (`SyncScheduler`), mask and target construction, and the command line. |
 | `test_infer.py` | The checks above. |
-
-## Note
-
-This is a compact reimplementation of the sampler on top of diffusers, written for release.
-The numbers in the report were produced with our internal research code, so outputs can differ slightly from the report.

@@ -1,4 +1,4 @@
-"""Inference demo: training-free robot video generation with visual action synchronization.
+"""Inference code: training-free robot video generation with visual action synchronization.
 
 A rendered robot motion (the "visual action") steers a frozen image-to-video model at
 sampling time. No weight is trained or updated.
@@ -6,7 +6,7 @@ sampling time. No weight is trained or updated.
     python infer.py --image first.png --render render.mp4 --mask mask.mp4 \
         --prompt "A fixed camera view of a robot arm picking up the cup." --out out.mp4
 
-This demo implements the synchronization-only variant (Ours-fast in the report) on
+This code implements the synchronization-only variant (Ours-fast in the report) on
 Wan2.2-I2V-A14B through diffusers. Geometry-based selection is not included.
 """
 import argparse
