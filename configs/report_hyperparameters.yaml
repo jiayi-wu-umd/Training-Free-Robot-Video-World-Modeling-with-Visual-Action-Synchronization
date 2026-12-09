@@ -1,0 +1,36 @@
+# Every hyperparameter of the report (Table 21, "Hyperparameters"), for reference.
+# The control hyperparameters are identical for all six sets and both backbones.
+# infer.py implements the "render_target" and "synchronization.ours_fast" blocks on Wan2.2-I2V-A14B;
+# the selection of Ours and the Cosmos3-Nano integration are described in Appendix A of the report.
+
+render_target:
+  mask_erosion_px: 1               # before compositing the render over the first frame
+  appearance_change_threshold: 12  # of 255; maximum absolute RGB difference from frame 0
+  mask_dilation_px: 8              # before pooling to the latent grid
+
+synchronization:
+  ours:      {hold: 0.35, release: 0.65}
+  ours_fast: {hold: 0.45, release: 0.75}
+
+selection:                         # Ours only
+  candidates: 4                    # one deterministic proposal, three with fully resampled noise
+  active_range: [0.30, 0.80]       # of the step fraction f_k
+  scored_frames: every second eligible latent group
+  min_rendered_robot_coverage: 0.002
+  depth_term_weight: 0.5
+  depth_hinge_margin: 0.05
+  depth_ring_width_px: 12
+  moge2_token_budget: 1200
+
+vacated_region_handling:           # reported separately in the report
+  inpainting: OpenCV Telea, radius 5 px, inside the initial robot mask dilated by 8 px
+  schedule: {hold: 0.70, release: 1.00}
+
+backbones:
+  cosmos3_nano:    {steps: 30, guidance: 6.0, shift: 5.0}
+  wan22_i2v_a14b:  {steps: 40, guidance: 3.5, shift: 3.0}
+
+evaluation:
+  seed: 0
+  units: 595                       # six sets, four-second clips
+  bootstrap_resamples: 10000       # paired over units; pooled rows resample within each set

@@ -1,0 +1,11 @@
+# The "no action" baseline: the same frozen Wan2.2-I2V-A14B, inputs and seed, without synchronization.
+model: Wan-AI/Wan2.2-I2V-A14B-Diffusers
+width: 832
+height: 480
+frames: 61
+fps: 15
+steps: 40
+guidance: 3.5
+shift: 3.0
+sync: false
+seed: 0

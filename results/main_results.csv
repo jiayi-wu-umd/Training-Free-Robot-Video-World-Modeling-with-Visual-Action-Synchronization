@@ -1,0 +1,230 @@
+scope,group,method,method_key,psnr,ssim,lpips,tlpips,fvd,iou_ctrl,nerr_ind,nerr,kp_err,psnr_robot
+Grippers (3 sets),"trained, action or state sequence",Cosmos3-Nano action mode,cosmos3_fd,15.6512,0.7526,0.3356,,516.2800,0.5437,38.0900,,9.8303,11.0693
+Grippers (3 sets),"trained, action or state sequence",IRASim,irasim,13.4776,0.7209,0.4100,,958.3700,0.4753,40.6607,,10.5217,10.5243
+Grippers (3 sets),"trained, latent actions from the real future video",DreamDojo,dreamdojo,18.9753,0.8457,0.1814,,263.3567,0.6680,33.0803,,5.4513,13.0004
+Grippers (3 sets),"trained, rendered-body control (reference)",Masked Visual Actions,mva,20.3997,0.8674,0.1647,,335.8867,0.8320,26.2647,,2.3980,15.2015
+Grippers (3 sets),"trained, rendered-body control (reference)",Cosmos3-Nano-Sim-Transfer,cosmos_transfer_normal,18.7158,0.8502,0.1814,,669.9767,0.9020,21.7857,,2.7580,12.2546
+Grippers (3 sets),"trained, rendered-body control (reference)",Wan2.2-Fun-Control,bl_funcontrol_normal,18.3243,0.8247,0.2297,,444.9300,0.8857,21.8673,,2.0197,14.1853
+Grippers (3 sets),"trained, rendered-body control (reference)",VACE,bl_vace_normal,18.1474,0.8170,0.2197,,415.9033,0.8703,22.1520,,2.7527,13.8807
+Grippers (3 sets),"trained, rendered-body control (reference)",Ctrl-Adapter,ctrl_adapter,11.6996,0.5695,0.5961,,2275.7300,0.7790,32.8923,,3.5357,10.0561
+Grippers (3 sets),"trained, rendered-body control (reference)",InterDyn,interdyn,18.9622,0.8210,0.2614,,377.7767,0.8190,27.7543,,3.1980,14.0391
+Grippers (3 sets),"trained, skeleton or point tracks",OSCAR,oscar,19.0322,0.8507,0.1866,,264.2333,0.7167,31.5363,,3.0440,13.6248
+Grippers (3 sets),"trained, skeleton or point tracks",RynnWorld-Teleop,rynnworld,15.0544,0.7540,0.4013,,769.2767,0.5387,39.8130,,7.4037,10.4615
+Grippers (3 sets),"trained, skeleton or point tracks",Diffusion as Shader,das,16.8702,0.8001,0.2559,,506.2300,0.5847,36.6110,,6.6930,11.7056
+Grippers (3 sets),"trained, image and text only",TesserAct,tesseract,15.9384,0.8218,0.2586,,691.1933,0.4373,41.1417,,11.1183,10.0706
+Grippers (3 sets),"training-free, frozen Cosmos3-Nano",No action,tfr_v2w_cosmos,17.7619,0.8612,0.1877,,448.5967,0.5347,37.7970,,8.1107,11.3724
+Grippers (3 sets),"training-free, frozen Cosmos3-Nano",Composite only (no video model),tfr_composite,16.9496,0.8653,0.1922,,544.6167,0.8397,22.9193,,2.5860,10.6781
+Grippers (3 sets),"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.5",tfr_sdedit50_cosmos,17.0996,0.8589,0.1939,,544.1800,0.8293,22.7713,,8.3680,10.9329
+Grippers (3 sets),"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.7",tfr_sdedit70_cosmos,17.1881,0.8586,0.1932,,541.7733,0.8147,23.4187,,8.0583,11.0787
+Grippers (3 sets),"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.9",tfr_sdedit90_cosmos,17.3771,0.8577,0.1916,,483.7267,0.7790,28.8313,,6.8643,11.3262
+Grippers (3 sets),"training-free, frozen Cosmos3-Nano",RePaint-style replacement,tfr_repaint_cosmos,18.3035,0.8689,0.1815,,423.0067,0.8330,24.2073,,8.1007,11.9885
+Grippers (3 sets),"training-free, frozen Cosmos3-Nano",Synchronization without release,tfr_norelease_cosmos,18.3596,0.8679,0.1810,,406.0733,0.8183,24.5660,,7.8520,12.1747
+Grippers (3 sets),"ours, frozen Cosmos3-Nano",Ours-fast,tfr_oursfast_cosmos,18.7930,0.8697,0.1759,,377.9733,0.7520,28.3977,,5.5020,12.9082
+Grippers (3 sets),"ours, frozen Cosmos3-Nano",Ours,tfr_ours_cosmos,18.8111,0.8665,0.1791,,357.3333,0.7500,28.4970,,5.0993,13.1403
+Grippers (3 sets),"ours, frozen Cosmos3-Nano",Ours-fast + vacated-region handling,tfr_oursfast_cosmos_vac,19.4552,0.8772,0.1726,,382.3800,0.8247,26.9833,,4.7310,12.9313
+Grippers (3 sets),"ours, frozen Cosmos3-Nano",Ours + vacated-region handling,tfr_ours_cosmos_vac,19.4667,0.8747,0.1753,,357.4600,0.8190,26.6233,,4.2913,13.3380
+Grippers (3 sets),frozen Wan2.2-I2V-A14B,No action,tfr_v2w_wan14b,14.5180,0.7485,0.3681,,705.1800,0.4287,43.0310,,11.8483,10.0574
+Grippers (3 sets),frozen Wan2.2-I2V-A14B,Ours-fast,tfr_oursfast_wan14b,15.1090,0.7582,0.3507,,667.9367,0.7147,29.7707,,8.0663,11.2854
+Grippers (3 sets),frozen Wan2.2-I2V-A14B,Ours,tfr_ours_wan14b,15.3053,0.7641,0.3480,,642.8467,0.7253,28.9237,,6.7253,11.3254
+Grippers (3 sets),reference,Real video,gt,,,,,,0.8460,25.2300,,1.8570,
+Dexterous hands (3 sets),"trained, action or state sequence",Cosmos3-Nano action mode,cosmos3_fd,15.2322,0.6321,0.2960,,879.4733,0.5140,38.3880,,5.1027,10.2554
+Dexterous hands (3 sets),"trained, latent actions from the real future video",DreamDojo,dreamdojo,17.9720,0.7156,0.2682,,305.2233,0.6723,31.8567,,3.7390,13.1266
+Dexterous hands (3 sets),"trained, rendered-body control (reference)",Masked Visual Actions,mva,18.8219,0.7163,0.2520,,440.1567,0.8460,24.8977,,1.7943,14.9576
+Dexterous hands (3 sets),"trained, rendered-body control (reference)",Cosmos3-Nano-Sim-Transfer,cosmos_transfer_normal,17.7775,0.7042,0.2592,,958.0000,0.9080,22.1213,,2.0110,12.8936
+Dexterous hands (3 sets),"trained, rendered-body control (reference)",Wan2.2-Fun-Control,bl_funcontrol_normal,17.5265,0.7013,0.2985,,719.6833,0.8827,22.4663,,1.8343,14.1406
+Dexterous hands (3 sets),"trained, rendered-body control (reference)",VACE,bl_vace_normal,17.7836,0.6947,0.2505,,549.4500,0.8717,23.1377,,1.8427,13.7926
+Dexterous hands (3 sets),"trained, rendered-body control (reference)",Ctrl-Adapter,ctrl_adapter,12.6569,0.4872,0.5570,,2525.4433,0.7603,30.3610,,2.1777,10.7451
+Dexterous hands (3 sets),"trained, rendered-body control (reference)",InterDyn,interdyn,18.3056,0.6947,0.3503,,653.8667,0.8227,26.5740,,1.9657,14.1155
+Dexterous hands (3 sets),"trained, skeleton or point tracks",OSCAR,oscar,16.9115,0.6599,0.3038,,396.6033,0.7033,31.0343,,3.6117,12.8515
+Dexterous hands (3 sets),"trained, skeleton or point tracks",RynnWorld-Teleop,rynnworld,14.5325,0.6244,0.4229,,995.8333,0.5710,36.4383,,5.0043,10.5705
+Dexterous hands (3 sets),"trained, skeleton or point tracks",Diffusion as Shader,das,16.1883,0.6876,0.2943,,678.8700,0.5667,34.9627,,4.6733,11.2233
+Dexterous hands (3 sets),"trained, image and text only",TesserAct,tesseract,14.7668,0.6772,0.3513,,1011.8667,0.3637,40.4733,,9.0527,10.1335
+Dexterous hands (3 sets),"training-free, frozen Cosmos3-Nano",No action,tfr_v2w_cosmos,15.3711,0.6869,0.3097,,560.1633,0.4613,38.9037,,6.4753,10.4159
+Dexterous hands (3 sets),"training-free, frozen Cosmos3-Nano",Composite only (no video model),tfr_composite,15.5913,0.7156,0.2748,,1161.1167,0.8037,20.9680,,1.3153,10.2383
+Dexterous hands (3 sets),"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.5",tfr_sdedit50_cosmos,15.7389,0.7062,0.2783,,1137.5100,0.7870,21.4423,,5.3273,10.4551
+Dexterous hands (3 sets),"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.7",tfr_sdedit70_cosmos,15.8058,0.7049,0.2769,,1121.5600,0.7743,22.3163,,5.2453,10.5397
+Dexterous hands (3 sets),"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.9",tfr_sdedit90_cosmos,15.8302,0.6988,0.2766,,958.0867,0.7290,29.1673,,5.1547,10.5643
+Dexterous hands (3 sets),"training-free, frozen Cosmos3-Nano",RePaint-style replacement,tfr_repaint_cosmos,16.0538,0.7028,0.3015,,799.0433,0.7890,22.4240,,5.2810,11.2879
+Dexterous hands (3 sets),"training-free, frozen Cosmos3-Nano",Synchronization without release,tfr_norelease_cosmos,15.9995,0.7001,0.3031,,773.9700,0.7747,22.7720,,5.1903,11.3550
+Dexterous hands (3 sets),"ours, frozen Cosmos3-Nano",Ours-fast,tfr_oursfast_cosmos,16.2046,0.6983,0.3022,,718.7033,0.7073,27.6960,,4.9083,11.7160
+Dexterous hands (3 sets),"ours, frozen Cosmos3-Nano",Ours,tfr_ours_cosmos,16.2358,0.6920,0.3076,,655.7033,0.6960,28.8740,,4.7750,11.9517
+Dexterous hands (3 sets),"ours, frozen Cosmos3-Nano",Ours-fast + vacated-region handling,tfr_oursfast_cosmos_vac,16.9022,0.7118,0.3004,,757.8867,0.8177,25.9833,,3.6587,11.7415
+Dexterous hands (3 sets),"ours, frozen Cosmos3-Nano",Ours + vacated-region handling,tfr_ours_cosmos_vac,16.8536,0.7073,0.3075,,697.5567,0.8077,26.6187,,3.4720,12.1041
+Dexterous hands (3 sets),frozen Wan2.2-I2V-A14B,No action,tfr_v2w_wan14b,14.0975,0.6349,0.3935,,737.3967,0.3587,41.5587,,11.1300,9.8869
+Dexterous hands (3 sets),frozen Wan2.2-I2V-A14B,Ours-fast,tfr_oursfast_wan14b,14.8124,0.6461,0.3697,,848.3900,0.7487,24.7770,,6.0327,11.1647
+Dexterous hands (3 sets),frozen Wan2.2-I2V-A14B,Ours,tfr_ours_wan14b,14.9926,0.6525,0.3659,,893.1200,0.7467,24.1917,,5.8477,11.2589
+Dexterous hands (3 sets),reference,Real video,gt,,,,,,0.8440,24.1230,,1.7917,
+DROID,"trained, action or state sequence",Cosmos3-Nano action mode,cosmos3_fd,17.2121,0.6788,0.2713,0.0090,321.5300,0.6510,33.4260,32.5150,3.3700,13.1702
+DROID,"trained, action or state sequence",Ctrl-World,ctrl_world,22.0715,0.7853,0.2519,0.0355,230.3000,0.7920,26.3320,25.2780,2.4270,18.8530
+DROID,"trained, action or state sequence",IRASim,irasim,15.1479,0.6724,0.3689,0.0839,759.1000,0.4230,42.4650,41.4490,10.1030,11.0744
+DROID,"trained, latent actions from the real future video",DreamDojo,dreamdojo,19.8597,0.8110,0.1383,0.0163,262.8800,0.6860,32.0180,31.2750,3.3280,13.9574
+DROID,"trained, rendered-body control (reference)",Masked Visual Actions,mva,20.9022,0.8125,0.1156,0.0247,265.9200,0.8620,22.9720,20.9690,1.7560,16.8117
+DROID,"trained, rendered-body control (reference)",Cosmos3-Nano-Sim-Transfer,cosmos_transfer_normal,20.3090,0.8382,0.1204,0.0139,407.3700,0.9230,21.4750,18.0470,3.0010,14.0471
+DROID,"trained, rendered-body control (reference)",Wan2.2-Fun-Control,bl_funcontrol_normal,18.1333,0.7391,0.2427,0.0279,428.3300,0.8870,21.7560,19.2100,1.1000,15.8599
+DROID,"trained, rendered-body control (reference)",VACE,bl_vace_normal,18.7270,0.7687,0.1649,0.0160,330.4700,0.8720,22.2820,19.7540,2.2820,15.3503
+DROID,"trained, rendered-body control (reference)",Ctrl-Adapter,ctrl_adapter,10.6468,0.4409,0.6370,0.0816,1917.1500,0.6920,35.3800,36.7680,1.9670,10.4456
+DROID,"trained, rendered-body control (reference)",InterDyn,interdyn,18.7323,0.7213,0.2856,0.0264,418.9100,0.8020,27.4930,28.5820,2.6780,14.4556
+DROID,"trained, skeleton or point tracks",OSCAR,oscar,20.2752,0.8157,0.1477,0.0201,236.6100,0.7440,29.3900,28.3600,2.2220,14.7659
+DROID,"trained, skeleton or point tracks",RynnWorld-Teleop,rynnworld,16.2444,0.6818,0.2895,0.0153,697.4000,0.5160,40.1540,39.3950,8.1880,12.1073
+DROID,"trained, skeleton or point tracks",Diffusion as Shader,das,16.2350,0.6980,0.2781,0.0379,634.1300,0.5400,37.5950,37.2200,7.4040,12.4188
+DROID,"trained, image and text only",TesserAct,tesseract,16.7403,0.7995,0.2023,0.0353,596.8900,0.3850,44.3570,43.8820,10.8110,10.3467
+DROID,"training-free, frozen Cosmos3-Nano",No action,tfr_v2w_cosmos,18.8087,0.8303,0.1422,0.0106,308.9500,0.5590,36.5350,35.6870,7.4230,12.3926
+DROID,"training-free, frozen Cosmos3-Nano",Composite only (no video model),tfr_composite,18.7415,0.8573,0.1306,0.0088,360.0100,0.8140,21.9390,19.5530,2.9120,12.1124
+DROID,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.5",tfr_sdedit50_cosmos,18.9159,0.8458,0.1308,0.0093,364.7000,0.8080,21.3790,19.9880,7.6730,12.4566
+DROID,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.7",tfr_sdedit70_cosmos,19.1012,0.8456,0.1284,0.0093,356.9300,0.7970,21.8690,19.9330,6.7460,12.7784
+DROID,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.9",tfr_sdedit90_cosmos,19.7623,0.8464,0.1188,0.0098,301.4600,0.7980,23.5980,21.7450,3.2620,13.7114
+DROID,"training-free, frozen Cosmos3-Nano",RePaint-style replacement,tfr_repaint_cosmos,19.9357,0.8508,0.1167,0.0133,311.9900,0.8610,22.1310,20.1420,7.7960,13.6982
+DROID,"training-free, frozen Cosmos3-Nano",Synchronization without release,tfr_norelease_cosmos,19.9429,0.8488,0.1185,0.0143,313.7300,0.8550,22.2690,20.3250,7.5520,13.8603
+DROID,"training-free, frozen Cosmos3-Nano",Best of 4 samples of Ours-fast,tfr_bestof4_cosmos,20.6711,0.8516,0.1105,0.0152,279.8600,0.8220,23.1520,20.6640,3.2620,14.9678
+DROID,"ours, frozen Cosmos3-Nano",Ours-fast,tfr_oursfast_cosmos,20.5665,0.8502,0.1122,0.0145,275.3400,0.8050,23.7150,21.5070,3.4190,14.9461
+DROID,"ours, frozen Cosmos3-Nano",Ours,tfr_ours_cosmos,21.2435,0.8517,0.1029,0.0141,233.6300,0.8250,23.2560,20.6610,2.7290,16.0938
+DROID,"ours, frozen Cosmos3-Nano",Ours-fast + vacated-region handling,tfr_oursfast_cosmos_vac,20.9987,0.8551,0.1123,0.0135,281.2600,0.8570,22.5520,20.5200,2.1330,15.1136
+DROID,"ours, frozen Cosmos3-Nano",Ours + vacated-region handling,tfr_ours_cosmos_vac,21.7193,0.8572,0.1043,0.0130,233.9300,0.8690,21.9950,19.3430,1.7970,16.6744
+DROID,frozen Wan2.2-I2V-A14B,No action,tfr_v2w_wan14b,14.0197,0.6419,0.3736,0.0668,794.3000,0.3650,44.3900,44.5680,13.2050,10.3079
+DROID,frozen Wan2.2-I2V-A14B,Ours-fast,tfr_oursfast_wan14b,14.8211,0.6636,0.3391,0.0632,704.5200,0.7200,28.2500,27.0790,6.9220,12.3487
+DROID,frozen Wan2.2-I2V-A14B,Ours,tfr_ours_wan14b,15.0880,0.6739,0.3334,0.0518,640.7300,0.7240,27.0340,24.8230,5.0700,12.5094
+DROID,composition with a trained control model,"Wan2.2-Fun-Control, our sampler",funcontrol_ctl,18.1679,0.7406,0.2409,0.0278,429.2200,0.8830,21.8100,19.2190,1.2000,15.9056
+DROID,composition with a trained control model,Wan2.2-Fun-Control + synchronization,funcontrol_ctl_sync,17.3673,0.7396,0.2459,0.0280,438.8300,0.8920,21.4070,18.8970,1.5700,14.1541
+DROID,reference,Real video,gt,,,,,,0.8970,21.7240,18.3880,1.0350,
+HRDexDB-Robotiq,"trained, action or state sequence",Cosmos3-Nano action mode,cosmos3_fd,15.1090,0.8453,0.3208,0.0254,543.9600,0.5960,37.5840,38.3310,5.3230,10.5962
+HRDexDB-Robotiq,"trained, action or state sequence",IRASim,irasim,13.0663,0.8351,0.4231,0.0487,1064.7400,0.6020,37.2930,38.2990,4.3600,10.1976
+HRDexDB-Robotiq,"trained, latent actions from the real future video",DreamDojo,dreamdojo,18.4845,0.9043,0.1973,0.0235,276.3300,0.7110,32.0070,32.0310,3.2030,12.9683
+HRDexDB-Robotiq,"trained, rendered-body control (reference)",Masked Visual Actions,mva,19.2995,0.9061,0.2302,0.0367,442.5400,0.8640,26.6830,24.6720,1.9000,14.7257
+HRDexDB-Robotiq,"trained, rendered-body control (reference)",Cosmos3-Nano-Sim-Transfer,cosmos_transfer_normal,14.4711,0.8353,0.2813,0.0181,1306.0500,0.9140,19.9330,17.4590,2.2810,8.3323
+HRDexDB-Robotiq,"trained, rendered-body control (reference)",Wan2.2-Fun-Control,bl_funcontrol_normal,17.0858,0.8797,0.2675,0.0375,530.7500,0.9200,20.5290,18.8510,1.7040,13.7120
+HRDexDB-Robotiq,"trained, rendered-body control (reference)",VACE,bl_vace_normal,17.0472,0.8768,0.2383,0.0338,427.6700,0.8980,20.8560,19.3860,1.8110,13.3156
+HRDexDB-Robotiq,"trained, rendered-body control (reference)",Ctrl-Adapter,ctrl_adapter,11.5902,0.7358,0.5889,0.0766,1722.3300,0.8510,33.2610,31.9870,2.3080,9.2296
+HRDexDB-Robotiq,"trained, rendered-body control (reference)",InterDyn,interdyn,18.2206,0.8887,0.2734,0.0699,354.4400,0.8610,25.9240,25.6060,1.7680,14.3781
+HRDexDB-Robotiq,"trained, skeleton or point tracks",OSCAR,oscar,17.9682,0.8992,0.2134,0.0249,294.3500,0.7270,31.0510,31.3130,2.0340,13.1487
+HRDexDB-Robotiq,"trained, skeleton or point tracks",RynnWorld-Teleop,rynnworld,11.5413,0.7795,0.5686,0.0227,1034.3300,0.5920,39.1190,38.5360,4.9980,9.0547
+HRDexDB-Robotiq,"trained, skeleton or point tracks",Diffusion as Shader,das,16.1988,0.8786,0.2731,0.0433,574.8500,0.6290,33.9960,34.4350,3.8850,11.0169
+HRDexDB-Robotiq,"trained, image and text only",TesserAct,tesseract,15.5968,0.8841,0.2695,0.0376,739.4600,0.5260,39.6260,40.4700,5.7100,10.2054
+HRDexDB-Robotiq,"training-free, frozen Cosmos3-Nano",No action,tfr_v2w_cosmos,17.2070,0.8998,0.2220,0.0050,644.1700,0.6360,35.8670,36.3960,4.2360,11.4058
+HRDexDB-Robotiq,"training-free, frozen Cosmos3-Nano",Composite only (no video model),tfr_composite,14.9253,0.8924,0.2311,0.0169,811.9300,0.8820,26.0230,24.6620,1.4480,8.2335
+HRDexDB-Robotiq,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.5",tfr_sdedit50_cosmos,15.0471,0.8892,0.2342,0.0189,797.6900,0.8720,25.4370,29.1790,4.0390,8.3876
+HRDexDB-Robotiq,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.7",tfr_sdedit70_cosmos,15.0457,0.8887,0.2342,0.0191,800.1400,0.8540,26.0570,29.4400,4.0350,8.3832
+HRDexDB-Robotiq,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.9",tfr_sdedit90_cosmos,14.8269,0.8858,0.2393,0.0195,715.8900,0.8110,32.4680,33.3330,3.9980,8.0779
+HRDexDB-Robotiq,"training-free, frozen Cosmos3-Nano",RePaint-style replacement,tfr_repaint_cosmos,16.2257,0.8926,0.2366,0.0198,585.0300,0.8270,27.9740,28.7300,4.0830,9.8849
+HRDexDB-Robotiq,"training-free, frozen Cosmos3-Nano",Synchronization without release,tfr_norelease_cosmos,16.4787,0.8933,0.2333,0.0191,550.3100,0.8130,28.4830,28.8550,4.0680,10.2380
+HRDexDB-Robotiq,"ours, frozen Cosmos3-Nano",Ours-fast,tfr_oursfast_cosmos,16.9504,0.8965,0.2293,0.0140,511.2100,0.7330,32.2600,32.7980,4.1220,10.9077
+HRDexDB-Robotiq,"ours, frozen Cosmos3-Nano",Ours,tfr_ours_cosmos,16.3581,0.8902,0.2376,0.0183,517.9400,0.7140,32.8350,32.5710,4.3070,10.4862
+HRDexDB-Robotiq,"ours, frozen Cosmos3-Nano",Ours-fast + vacated-region handling,tfr_oursfast_cosmos_vac,17.3511,0.9014,0.2244,0.0192,511.5000,0.8180,31.3410,31.4670,3.3910,10.7568
+HRDexDB-Robotiq,"ours, frozen Cosmos3-Nano",Ours + vacated-region handling,tfr_ours_cosmos_vac,16.4965,0.8947,0.2359,0.0232,505.9600,0.7970,30.7480,30.1200,3.5580,10.2165
+HRDexDB-Robotiq,frozen Wan2.2-I2V-A14B,No action,tfr_v2w_wan14b,14.4695,0.8489,0.3578,0.0322,692.9300,0.5670,38.0360,38.5150,9.2070,10.5052
+HRDexDB-Robotiq,frozen Wan2.2-I2V-A14B,Ours-fast,tfr_oursfast_wan14b,14.4502,0.8485,0.3546,0.0389,651.3200,0.7640,32.0960,31.7030,5.9420,10.0923
+HRDexDB-Robotiq,frozen Wan2.2-I2V-A14B,Ours,tfr_ours_wan14b,14.3769,0.8485,0.3585,0.0339,690.8900,0.7780,31.2930,29.5520,4.9870,9.9222
+HRDexDB-Robotiq,composition with a trained control model,"Wan2.2-Fun-Control, our sampler",funcontrol_ctl,17.0707,0.8794,0.2672,0.0374,514.7400,0.9190,20.5970,18.9030,1.7310,13.6728
+HRDexDB-Robotiq,composition with a trained control model,Wan2.2-Fun-Control + synchronization,funcontrol_ctl_sync,16.8755,0.8749,0.2844,0.0363,523.7600,0.9170,18.0300,15.6450,1.8200,13.1527
+HRDexDB-Robotiq,reference,Real video,gt,,,,,,0.8640,23.5840,21.8120,1.7220,
+Real world,"trained, action or state sequence",Cosmos3-Nano action mode,cosmos3_fd,14.6325,0.7336,0.4148,0.0587,683.3500,0.3840,43.2600,43.3250,20.7980,9.4414
+Real world,"trained, action or state sequence",IRASim,irasim,12.2187,0.6551,0.4379,0.0898,1051.2700,0.4010,42.2240,41.4260,17.1020,10.3010
+Real world,"trained, latent actions from the real future video",DreamDojo,dreamdojo,18.5816,0.8219,0.2085,0.0372,250.8600,0.6070,35.2160,37.1230,9.8230,12.0754
+Real world,"trained, rendered-body control (reference)",Masked Visual Actions,mva,20.9973,0.8836,0.1482,0.0326,299.2000,0.7700,29.1390,30.0330,3.5380,14.0671
+Real world,"trained, rendered-body control (reference)",Cosmos3-Nano-Sim-Transfer,cosmos_transfer_normal,21.3672,0.8770,0.1426,0.0147,296.5100,0.8690,23.9490,22.7290,2.9920,14.3843
+Real world,"trained, rendered-body control (reference)",Wan2.2-Fun-Control,bl_funcontrol_normal,19.7537,0.8552,0.1790,0.0275,375.7100,0.8500,23.3170,22.2370,3.2550,12.9839
+Real world,"trained, rendered-body control (reference)",VACE,bl_vace_normal,18.6681,0.8054,0.2558,0.0278,489.5700,0.8410,23.3180,22.0020,4.1650,12.9761
+Real world,"trained, rendered-body control (reference)",Ctrl-Adapter,ctrl_adapter,12.8617,0.5319,0.5625,0.1040,3187.7100,0.7940,30.0360,32.1040,6.3320,10.4932
+Real world,"trained, rendered-body control (reference)",InterDyn,interdyn,19.9338,0.8530,0.2252,0.0598,359.9800,0.7940,29.8460,32.5000,5.1480,13.2836
+Real world,"trained, skeleton or point tracks",OSCAR,oscar,18.8532,0.8373,0.1986,0.0402,261.7400,0.6790,34.1680,36.7900,4.8760,12.9599
+Real world,"trained, skeleton or point tracks",RynnWorld-Teleop,rynnworld,17.3776,0.8008,0.3459,0.0205,576.1000,0.5080,40.1660,41.6090,9.0250,10.2226
+Real world,"trained, skeleton or point tracks",Diffusion as Shader,das,18.1768,0.8238,0.2166,0.0388,309.7100,0.5850,38.2420,39.9060,8.7900,11.6810
+Real world,"trained, image and text only",TesserAct,tesseract,15.4781,0.7818,0.3039,0.0565,737.2300,0.4010,39.4420,41.0700,16.8340,9.6596
+Real world,"training-free, frozen Cosmos3-Nano",No action,tfr_v2w_cosmos,17.2701,0.8535,0.1990,0.0129,392.6700,0.4090,40.9890,41.1860,12.6730,10.3187
+Real world,"training-free, frozen Cosmos3-Nano",Composite only (no video model),tfr_composite,17.1821,0.8461,0.2150,0.0206,461.9100,0.8230,20.7960,20.3380,3.3980,11.6885
+Real world,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.5",tfr_sdedit50_cosmos,17.3358,0.8417,0.2166,0.0219,470.1500,0.8080,21.4980,22.5390,13.3920,11.9546
+Real world,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.7",tfr_sdedit70_cosmos,17.4174,0.8415,0.2171,0.0221,468.2500,0.7930,22.3300,23.8000,13.3940,12.0746
+Real world,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.9",tfr_sdedit90_cosmos,17.5420,0.8410,0.2168,0.0212,433.8300,0.7280,30.4280,30.1470,13.3330,12.1893
+Real world,"training-free, frozen Cosmos3-Nano",RePaint-style replacement,tfr_repaint_cosmos,18.7492,0.8632,0.1911,0.0300,372.0000,0.8110,22.5170,23.3510,12.4230,12.3823
+Real world,"training-free, frozen Cosmos3-Nano",Synchronization without release,tfr_norelease_cosmos,18.6571,0.8617,0.1911,0.0306,354.1800,0.7870,22.9460,23.8530,11.9360,12.4257
+Real world,"ours, frozen Cosmos3-Nano",Ours-fast,tfr_oursfast_cosmos,18.8622,0.8623,0.1863,0.0281,347.3700,0.7180,29.2180,29.0740,8.9650,12.8707
+Real world,"ours, frozen Cosmos3-Nano",Ours,tfr_ours_cosmos,18.8317,0.8575,0.1968,0.0287,320.4300,0.7110,29.4000,29.1540,8.2620,12.8409
+Real world,"ours, frozen Cosmos3-Nano",Ours-fast + vacated-region handling,tfr_oursfast_cosmos_vac,20.0158,0.8752,0.1812,0.0269,354.3800,0.7990,27.0570,26.8450,8.6690,12.9236
+Real world,"ours, frozen Cosmos3-Nano",Ours + vacated-region handling,tfr_ours_cosmos_vac,20.1843,0.8723,0.1856,0.0265,332.4900,0.7910,27.1270,26.6960,7.5190,13.1232
+Real world,frozen Wan2.2-I2V-A14B,No action,tfr_v2w_wan14b,15.0649,0.7547,0.3729,0.0635,628.3100,0.3540,46.6670,47.5590,13.1330,9.3590
+Real world,frozen Wan2.2-I2V-A14B,Ours-fast,tfr_oursfast_wan14b,16.0556,0.7625,0.3583,0.0670,647.9700,0.6600,28.9660,29.7200,11.3350,11.4151
+Real world,frozen Wan2.2-I2V-A14B,Ours,tfr_ours_wan14b,16.4509,0.7700,0.3522,0.0575,596.9200,0.6740,28.4440,27.6880,10.1190,11.5446
+Real world,reference,Real video,gt,,,,,,0.7770,30.3820,30.1570,2.8140,
+T-Rex,"trained, action or state sequence",Cosmos3-Nano action mode,cosmos3_fd,17.8305,0.5564,0.2033,0.0027,1256.7900,0.6020,38.1950,35.7620,2.0830,12.4752
+T-Rex,"trained, latent actions from the real future video",DreamDojo,dreamdojo,23.3415,0.7645,0.1658,0.0079,206.8900,0.7970,27.2620,24.7420,1.1090,18.3576
+T-Rex,"trained, rendered-body control (reference)",Masked Visual Actions,mva,22.5922,0.7165,0.1534,0.0173,410.3600,0.8660,26.2360,23.3050,0.8280,18.5605
+T-Rex,"trained, rendered-body control (reference)",Cosmos3-Nano-Sim-Transfer,cosmos_transfer_normal,25.0358,0.7927,0.1029,0.0049,230.8800,0.8970,25.8050,21.0370,0.5590,20.3096
+T-Rex,"trained, rendered-body control (reference)",Wan2.2-Fun-Control,bl_funcontrol_normal,22.6717,0.7336,0.1519,0.0108,436.5700,0.8740,25.6080,20.7280,0.5750,18.5022
+T-Rex,"trained, rendered-body control (reference)",VACE,bl_vace_normal,21.6755,0.7041,0.1462,0.0087,543.2400,0.8570,25.9950,21.4130,0.7030,17.6290
+T-Rex,"trained, rendered-body control (reference)",Ctrl-Adapter,ctrl_adapter,14.4194,0.3535,0.4900,0.0356,3386.6300,0.7180,28.3480,29.2710,1.1860,12.9891
+T-Rex,"trained, rendered-body control (reference)",InterDyn,interdyn,22.2600,0.6843,0.3022,0.0164,850.2600,0.8460,27.0940,25.3810,0.8130,17.5558
+T-Rex,"trained, skeleton or point tracks",OSCAR,oscar,21.1138,0.6261,0.2121,0.0155,420.8000,0.7720,28.5330,26.8930,1.1180,16.8665
+T-Rex,"trained, skeleton or point tracks",RynnWorld-Teleop,rynnworld,18.9501,0.6115,0.2467,0.0089,984.3900,0.6340,36.8870,34.7670,1.4740,13.8298
+T-Rex,"trained, skeleton or point tracks",Diffusion as Shader,das,20.1002,0.7190,0.1788,0.0185,878.5600,0.6510,33.2370,31.6030,2.3920,14.4271
+T-Rex,"trained, image and text only",TesserAct,tesseract,17.4435,0.6920,0.2996,0.0519,1322.0300,0.4370,38.5350,37.2240,4.5680,12.7664
+T-Rex,"training-free, frozen Cosmos3-Nano",No action,tfr_v2w_cosmos,18.7844,0.7152,0.2105,0.0097,433.5800,0.5410,37.7370,35.8110,2.7610,13.1721
+T-Rex,"training-free, frozen Cosmos3-Nano",Composite only (no video model),tfr_composite,19.2603,0.7693,0.1723,0.0059,1043.8300,0.8440,21.9300,19.0190,0.4720,12.9828
+T-Rex,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.5",tfr_sdedit50_cosmos,19.5250,0.7479,0.1755,0.0056,1067.8400,0.8270,22.6440,19.3070,1.8070,13.3635
+T-Rex,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.7",tfr_sdedit70_cosmos,19.6637,0.7454,0.1732,0.0058,1041.6400,0.8170,23.6440,20.3280,1.6940,13.5199
+T-Rex,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.9",tfr_sdedit90_cosmos,19.8070,0.7345,0.1719,0.0073,866.8800,0.7860,29.1170,26.2450,1.4160,13.7411
+T-Rex,"training-free, frozen Cosmos3-Nano",RePaint-style replacement,tfr_repaint_cosmos,20.4806,0.7476,0.1859,0.0097,718.5600,0.7960,23.6690,21.0570,1.8090,15.2945
+T-Rex,"training-free, frozen Cosmos3-Nano",Synchronization without release,tfr_norelease_cosmos,20.2388,0.7429,0.1940,0.0112,677.5400,0.7810,23.8720,21.2960,1.7300,15.3179
+T-Rex,"training-free, frozen Cosmos3-Nano",Best of 4 samples of Ours-fast,tfr_bestof4_cosmos,20.8937,0.7438,0.1865,0.0109,638.2000,0.7690,27.0510,23.8090,1.5230,16.0674
+T-Rex,"ours, frozen Cosmos3-Nano",Ours-fast,tfr_oursfast_cosmos,20.5296,0.7378,0.1907,0.0126,668.4500,0.7470,28.1310,25.5640,1.5120,15.9361
+T-Rex,"ours, frozen Cosmos3-Nano",Ours,tfr_ours_cosmos,21.3722,0.7364,0.1703,0.0119,492.0100,0.7640,27.8060,24.4060,1.3830,16.8979
+T-Rex,"ours, frozen Cosmos3-Nano",Ours-fast + vacated-region handling,tfr_oursfast_cosmos_vac,21.7143,0.7525,0.1812,0.0116,592.9500,0.8280,26.6830,23.7300,1.1290,16.0107
+T-Rex,"ours, frozen Cosmos3-Nano",Ours + vacated-region handling,tfr_ours_cosmos_vac,22.4611,0.7500,0.1625,0.0104,454.0700,0.8430,26.6530,22.5280,1.0020,17.2377
+T-Rex,frozen Wan2.2-I2V-A14B,No action,tfr_v2w_wan14b,17.0385,0.6063,0.2852,0.0348,907.2900,0.4270,40.6350,38.7280,5.8110,12.3953
+T-Rex,frozen Wan2.2-I2V-A14B,Ours-fast,tfr_oursfast_wan14b,18.3388,0.6282,0.2476,0.0264,990.4800,0.7400,25.7350,23.3470,1.5080,14.8944
+T-Rex,frozen Wan2.2-I2V-A14B,Ours,tfr_ours_wan14b,18.7212,0.6383,0.2434,0.0202,1034.2200,0.7370,25.4700,21.8780,1.2830,15.1358
+T-Rex,composition with a trained control model,"Wan2.2-Fun-Control, our sampler",funcontrol_ctl,22.6724,0.7338,0.1519,0.0109,429.2900,0.8750,25.5690,20.7540,0.5770,18.5081
+T-Rex,composition with a trained control model,Wan2.2-Fun-Control + synchronization,funcontrol_ctl_sync,20.8489,0.7156,0.1814,0.0107,613.2100,0.8670,24.4710,20.0560,0.7170,15.4697
+T-Rex,reference,Real video,gt,,,,,,0.8660,25.8280,20.8620,0.5520,
+HRDexDB-Allegro,"trained, action or state sequence",Cosmos3-Nano action mode,cosmos3_fd,14.5017,0.8590,0.3032,0.0079,706.2000,0.4450,38.1580,39.4040,8.0420,8.5824
+HRDexDB-Allegro,"trained, latent actions from the real future video",DreamDojo,dreamdojo,16.5225,0.8844,0.2432,0.0221,310.7600,0.6500,32.6340,33.1940,4.4650,10.5850
+HRDexDB-Allegro,"trained, rendered-body control (reference)",Masked Visual Actions,mva,18.4129,0.8940,0.2844,0.0414,547.2300,0.8290,25.3770,24.0230,2.6660,13.4060
+HRDexDB-Allegro,"trained, rendered-body control (reference)",Cosmos3-Nano-Sim-Transfer,cosmos_transfer_normal,14.9468,0.8395,0.3045,0.0175,1015.9900,0.8850,18.8370,16.0360,2.8880,8.7174
+HRDexDB-Allegro,"trained, rendered-body control (reference)",Wan2.2-Fun-Control,bl_funcontrol_normal,16.2068,0.8660,0.3389,0.0467,908.5300,0.8780,19.9860,18.6890,2.4450,11.8974
+HRDexDB-Allegro,"trained, rendered-body control (reference)",VACE,bl_vace_normal,17.1082,0.8716,0.2737,0.0365,530.3100,0.8650,21.1560,19.0400,2.7650,11.9956
+HRDexDB-Allegro,"trained, rendered-body control (reference)",Ctrl-Adapter,ctrl_adapter,12.4800,0.7592,0.5939,0.0695,1955.9800,0.8240,32.8250,30.3390,2.9780,9.2176
+HRDexDB-Allegro,"trained, rendered-body control (reference)",InterDyn,interdyn,17.9304,0.8869,0.2908,0.0692,500.7000,0.8310,26.4620,24.5540,2.8000,12.6058
+HRDexDB-Allegro,"trained, skeleton or point tracks",OSCAR,oscar,16.1348,0.8773,0.2795,0.0298,372.7400,0.6550,32.6280,33.7790,5.1570,10.6286
+HRDexDB-Allegro,"trained, skeleton or point tracks",RynnWorld-Teleop,rynnworld,10.5156,0.7505,0.6530,0.0295,1294.4700,0.4770,37.4690,37.3360,9.9350,7.3089
+HRDexDB-Allegro,"trained, skeleton or point tracks",Diffusion as Shader,das,14.8573,0.8602,0.3223,0.0467,566.6000,0.4860,35.8090,36.6390,7.1040,9.0736
+HRDexDB-Allegro,"trained, image and text only",TesserAct,tesseract,13.9956,0.8606,0.3120,0.0383,671.2600,0.3820,40.3400,41.3820,10.2280,8.2052
+HRDexDB-Allegro,"training-free, frozen Cosmos3-Nano",No action,tfr_v2w_cosmos,14.6284,0.8667,0.2933,0.0056,713.4900,0.4470,38.2940,39.7010,8.5730,8.8857
+HRDexDB-Allegro,"training-free, frozen Cosmos3-Nano",Composite only (no video model),tfr_composite,14.1990,0.8699,0.2708,0.0150,1080.1000,0.7520,22.4410,23.5610,2.4770,8.3710
+HRDexDB-Allegro,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.5",tfr_sdedit50_cosmos,14.2739,0.8672,0.2762,0.0165,985.8500,0.7500,22.3310,26.4550,9.0880,8.4756
+HRDexDB-Allegro,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.7",tfr_sdedit70_cosmos,14.2633,0.8669,0.2765,0.0164,984.7500,0.7440,22.6090,26.3420,9.0810,8.4546
+HRDexDB-Allegro,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.9",tfr_sdedit90_cosmos,14.1126,0.8647,0.2795,0.0158,920.6700,0.7050,30.0850,31.6790,9.1500,8.1904
+HRDexDB-Allegro,"training-free, frozen Cosmos3-Nano",RePaint-style replacement,tfr_repaint_cosmos,14.7549,0.8680,0.2936,0.0193,806.2500,0.7400,24.4760,26.5680,8.9720,9.1204
+HRDexDB-Allegro,"training-free, frozen Cosmos3-Nano",Synchronization without release,tfr_norelease_cosmos,14.8752,0.8680,0.2922,0.0187,805.4100,0.7220,24.7270,27.1120,8.9290,9.2837
+HRDexDB-Allegro,"ours, frozen Cosmos3-Nano",Ours-fast,tfr_oursfast_cosmos,14.9985,0.8691,0.2935,0.0150,669.2900,0.6640,29.7530,32.1010,8.6000,9.3881
+HRDexDB-Allegro,"ours, frozen Cosmos3-Nano",Ours,tfr_ours_cosmos,14.2446,0.8592,0.3244,0.0183,690.2300,0.6290,31.5890,31.2300,8.4790,8.9753
+HRDexDB-Allegro,"ours, frozen Cosmos3-Nano",Ours-fast + vacated-region handling,tfr_oursfast_cosmos_vac,15.6420,0.8808,0.2872,0.0188,706.1100,0.8200,28.1210,29.1030,6.3280,9.3780
+HRDexDB-Allegro,"ours, frozen Cosmos3-Nano",Ours + vacated-region handling,tfr_ours_cosmos_vac,14.6541,0.8712,0.3230,0.0218,697.3500,0.8010,28.2660,27.4580,6.0840,8.9786
+HRDexDB-Allegro,frozen Wan2.2-I2V-A14B,No action,tfr_v2w_wan14b,13.4231,0.8341,0.3903,0.0442,751.0300,0.4060,39.3050,40.1700,12.9830,8.4821
+HRDexDB-Allegro,frozen Wan2.2-I2V-A14B,Ours-fast,tfr_oursfast_wan14b,13.7953,0.8371,0.3858,0.0421,801.9900,0.7220,27.6420,28.9930,11.6890,9.0653
+HRDexDB-Allegro,frozen Wan2.2-I2V-A14B,Ours,tfr_ours_wan14b,13.7522,0.8406,0.3744,0.0347,789.3500,0.7320,25.7540,25.2160,11.4620,9.0393
+HRDexDB-Allegro,reference,Real video,gt,,,,,,0.8430,22.4330,20.0390,2.6510,
+Xp-Teleop,"trained, action or state sequence",Cosmos3-Nano action mode,cosmos3_fd,13.3643,0.4810,0.3816,0.0280,675.4300,0.4950,38.8110,38.7220,5.1830,9.7086
+Xp-Teleop,"trained, latent actions from the real future video",DreamDojo,dreamdojo,14.0521,0.4980,0.3955,0.0642,398.0200,0.5700,35.6740,35.8210,5.6430,10.4371
+Xp-Teleop,"trained, rendered-body control (reference)",Masked Visual Actions,mva,15.4605,0.5384,0.3182,0.0658,362.8800,0.8430,23.0800,23.1420,1.8890,12.9064
+Xp-Teleop,"trained, rendered-body control (reference)",Cosmos3-Nano-Sim-Transfer,cosmos_transfer_normal,13.3498,0.4803,0.3702,0.0257,1627.1300,0.9420,21.7220,18.4430,2.5860,9.6537
+Xp-Teleop,"trained, rendered-body control (reference)",Wan2.2-Fun-Control,bl_funcontrol_normal,13.7011,0.5042,0.4047,0.0705,813.9500,0.8960,21.8050,20.2150,2.4830,12.0223
+Xp-Teleop,"trained, rendered-body control (reference)",VACE,bl_vace_normal,14.5670,0.5084,0.3316,0.0399,574.8000,0.8930,22.2620,20.2330,2.0600,11.7532
+Xp-Teleop,"trained, rendered-body control (reference)",Ctrl-Adapter,ctrl_adapter,11.0714,0.3489,0.5871,0.0772,2233.7200,0.7390,29.9100,30.6240,2.3690,10.0286
+Xp-Teleop,"trained, rendered-body control (reference)",InterDyn,interdyn,14.7263,0.5129,0.4578,0.0831,610.6400,0.7910,26.1660,29.0550,2.2840,12.1849
+Xp-Teleop,"trained, skeleton or point tracks",OSCAR,oscar,13.4860,0.4763,0.4197,0.0656,396.2700,0.6830,31.9420,32.2000,4.5600,11.0595
+Xp-Teleop,"trained, skeleton or point tracks",RynnWorld-Teleop,rynnworld,14.1317,0.5113,0.3690,0.0287,708.6400,0.6020,34.9590,35.2980,3.6040,10.5728
+Xp-Teleop,"trained, skeleton or point tracks",Diffusion as Shader,das,13.6074,0.4836,0.3817,0.0573,591.4500,0.5630,35.8420,36.2500,4.5240,10.1691
+Xp-Teleop,"trained, image and text only",TesserAct,tesseract,12.8614,0.4791,0.4423,0.0674,1042.3100,0.2720,42.5450,42.5970,12.3620,9.4289
+Xp-Teleop,"training-free, frozen Cosmos3-Nano",No action,tfr_v2w_cosmos,12.7006,0.4787,0.4253,0.0427,533.4200,0.3960,40.6800,41.0630,8.0920,9.1898
+Xp-Teleop,"training-free, frozen Cosmos3-Nano",Composite only (no video model),tfr_composite,13.3146,0.5077,0.3814,0.0261,1359.4200,0.8150,18.5330,15.3390,0.9970,9.3611
+Xp-Teleop,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.5",tfr_sdedit50_cosmos,13.4179,0.5036,0.3832,0.0265,1358.8400,0.7840,19.3520,17.7900,5.0870,9.5261
+Xp-Teleop,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.7",tfr_sdedit70_cosmos,13.4905,0.5024,0.3809,0.0264,1338.2900,0.7620,20.6960,19.5890,4.9610,9.6447
+Xp-Teleop,"training-free, frozen Cosmos3-Nano","SDEdit, sigma0 = 0.9",tfr_sdedit90_cosmos,13.5710,0.4971,0.3783,0.0264,1086.7100,0.6960,28.3000,28.4390,4.8980,9.7613
+Xp-Teleop,"training-free, frozen Cosmos3-Nano",RePaint-style replacement,tfr_repaint_cosmos,12.9258,0.4929,0.4251,0.0543,872.3200,0.8310,19.1270,16.8230,5.0620,9.4487
+Xp-Teleop,"training-free, frozen Cosmos3-Nano",Synchronization without release,tfr_norelease_cosmos,12.8846,0.4894,0.4230,0.0565,838.9600,0.8210,19.7170,17.3420,4.9120,9.4633
+Xp-Teleop,"ours, frozen Cosmos3-Nano",Ours-fast,tfr_oursfast_cosmos,13.0856,0.4880,0.4223,0.0558,818.3700,0.7110,25.2040,25.0640,4.6130,9.8239
+Xp-Teleop,"ours, frozen Cosmos3-Nano",Ours,tfr_ours_cosmos,13.0907,0.4804,0.4280,0.0576,784.8700,0.6950,27.2270,26.4500,4.4630,9.9819
+Xp-Teleop,"ours, frozen Cosmos3-Nano",Ours-fast + vacated-region handling,tfr_oursfast_cosmos_vac,13.3504,0.5021,0.4327,0.0539,974.6000,0.8050,23.1460,23.2210,3.5190,9.8358
+Xp-Teleop,"ours, frozen Cosmos3-Nano",Ours + vacated-region handling,tfr_ours_cosmos_vac,13.4456,0.5008,0.4369,0.0540,941.2500,0.7790,24.9370,24.2370,3.3300,10.0960
+Xp-Teleop,frozen Wan2.2-I2V-A14B,No action,tfr_v2w_wan14b,11.8309,0.4643,0.5049,0.0942,553.8700,0.2430,44.7360,44.7820,14.5960,8.7833
+Xp-Teleop,frozen Wan2.2-I2V-A14B,Ours-fast,tfr_oursfast_wan14b,12.3030,0.4731,0.4756,0.0786,752.7000,0.7840,20.9540,19.8880,4.9010,9.5344
+Xp-Teleop,frozen Wan2.2-I2V-A14B,Ours,tfr_ours_wan14b,12.5043,0.4787,0.4798,0.0685,855.7900,0.7710,21.3510,20.3470,4.7980,9.6015
+Xp-Teleop,reference,Real video,gt,,,,,,0.8230,24.1080,22.7450,2.1720,

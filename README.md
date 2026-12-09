@@ -1,6 +1,6 @@
 # Training-Free Robot Video World Modeling with Visual Action Synchronization
 
-Inference code for the CMSC848N final project by Jiayi Wu, Sihong Wu and Mu Yuan.
+Inference code, configuration files, evaluation scripts and result tables for the CMSC848N final project by Jiayi Wu, Sihong Wu and Mu Yuan.
 
 A rendered robot motion (the *visual action*) steers a frozen image-to-video model at sampling time.
 No weight is trained or updated.
@@ -47,6 +47,21 @@ python infer.py --image first.png --render render.mp4 --mask mask.mp4 \
     --out out.mp4
 ```
 
+The same run with the settings of the report, read from a configuration file:
+
+```bash
+python infer.py --config configs/ours_fast_wan22.yaml --image first.png --render render.mp4 --mask mask.mp4     --prompt "..." --out ours_fast.mp4
+python infer.py --config configs/no_action_wan22.yaml --image first.png --render render.mp4 --mask mask.mp4     --prompt "..." --out no_action.mp4
+```
+
+Every key of a configuration file is a command-line option, and an option given on the command line wins.
+
+| File | Content |
+|---|---|
+| `configs/ours_fast_wan22.yaml` | Ours-fast on Wan2.2-I2V-A14B with the frame plan of the benchmark units (61 frames, 832×480, seed 0). |
+| `configs/no_action_wan22.yaml` | The *no action* baseline: the same model, inputs and seed without synchronization. |
+| `configs/report_hyperparameters.yaml` | Every hyperparameter of the report, for both variants and both backbones, for reference. |
+
 Useful options:
 
 | Option | Default | Meaning |
@@ -60,18 +75,68 @@ Useful options:
 
 Wan2.2-I2V-A14B is large. The report's runs used 80 GB GPUs; use `--offload` and fewer `--frames` on smaller cards.
 
+## Evaluate
+
+Fidelity of one generated clip against the real video of the same unit:
+
+```bash
+python evaluate.py clip --pred ours_fast.mp4 --real real.mp4 --mask mask.mp4 --lpips --out ours_fast.json
+```
+
+This prints PSNR, SSIM, the PSNR inside the robot mask and, with `--lpips`, LPIPS (`pip install lpips`).
+As in the report, the metrics are averaged over all predicted frames after the first, and the reference of a predicted frame is the real frame nearest to its time stamp (`--pred-fps`, `--real-fps`).
+
+Difference between two methods, with the paired bootstrap of the report (10,000 resamples over units):
+
+```bash
+python evaluate.py compare ours_fast.csv no_action.csv --metric psnr --strata set
+```
+
+Each CSV file has one row per unit with a `unit` column and the metric columns.
+`--strata set` resamples units within each set, as the pooled rows of the report do.
+The command prints the mean paired difference, its 95 % interval and a two-sided p-value.
+
+The adherence metrics of the report use three public estimators that are not part of this repository: SAM 3 (IoU), NormalCrafter (normal error) and CoTracker3 (keypoint error).
+Appendix B of the report gives their protocol.
+
+## Results
+
+`results/` holds the evidence behind the tables of the report.
+
+| File | Content |
+|---|---|
+| `results/main_results.csv` | Every method on every scope (two track averages and six sets): PSNR, SSIM, LPIPS, tLPIPS, FVD, IoU, normal error, keypoint error, PSNR inside the robot mask. |
+| `results/criterion.csv` | The success criterion stated before the evaluation, per set and pooled, with 95 % intervals, for both variants and both backbones. |
+| `results/paired_differences.csv` | Paired differences between our variants and the training-free baselines over all 595 units, with 95 % intervals and p-values. |
+| `results/numbers.json` | Every aggregate that the tables and the text of the report quote; the three CSV files are reshaped from it by `python results/numbers_to_csv.py`. |
+| `results/tables_tex/` | The LaTeX tables of the project as generated from the per-unit metrics, including the per-set tables for all six embodiments. |
+
+Column names: `iou_ctrl` is the IoU with the commanded mask (SAM 3), `nerr_ind` the normal error with NormalCrafter, `nerr` the normal error with MoGe-2 (the estimator that the selector of *Ours* also uses), `kp_err` the keypoint error in per cent of the image diagonal, and `psnr_robot` the PSNR inside the robot mask.
+
+To reproduce a row of the main comparison for the variant in this repository:
+
+1. Take the units of a set: the real first frame, the prompt, the robot render and mask, and the real video (the report describes the six sets and their sources).
+2. Generate each unit twice with the two configuration files above.
+3. Score each clip with `evaluate.py clip` and collect the values in one CSV file per method.
+4. Compare the two files with `evaluate.py compare`, and compare the means with the `Ours-fast` and `No action` rows of the Wan2.2-I2V-A14B group in `results/main_results.csv`.
+
 ## Check the installation
 
 ```bash
 python test_infer.py
+python test_evaluate.py
 ```
 
-This runs on a CPU in seconds with a tiny randomly initialized model.
-It checks the sampler step against the equations of the report and the wiring into the diffusers pipeline.
+Both run on a CPU in seconds.
+`test_infer.py` uses a tiny randomly initialized model and checks the sampler step against the equations of the report and the wiring into the diffusers pipeline.
+`test_evaluate.py` checks the metrics, the bootstrap, the configuration files, and that the CSV files agree with `numbers.json` and with the headline numbers of the report.
 
 ## Files
 
 | File | Content |
 |---|---|
 | `infer.py` | The sampler (`SyncScheduler`), mask and target construction, and the command line. |
-| `test_infer.py` | The checks above. |
+| `evaluate.py` | Fidelity metrics of a clip and the paired bootstrap. |
+| `configs/` | Configuration files. |
+| `results/` | Result tables and the numbers behind them. |
+| `test_infer.py`, `test_evaluate.py` | The checks above. |

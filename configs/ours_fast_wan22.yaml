@@ -1,0 +1,22 @@
+# Ours-fast on Wan2.2-I2V-A14B: synchronization only, as evaluated in the report.
+# Every key is a command-line option of infer.py; options given on the command line win.
+model: Wan-AI/Wan2.2-I2V-A14B-Diffusers
+
+# Frame plan of the benchmark units: four seconds, 61 frames, 832x480 for 16:9 sources.
+# (The 4:3 HRDexDB cameras use width 736, height 544; HRDexDB-Allegro uses 69 frames.)
+width: 832
+height: 480
+frames: 61
+fps: 15
+
+# Sampling configuration of the backbone.
+steps: 40
+guidance: 3.5
+shift: 3.0
+
+# Synchronization schedule (h, r): full strength until 45 % of the steps, zero from 75 %.
+sync: true
+hold: 0.45
+release: 0.75
+
+seed: 0

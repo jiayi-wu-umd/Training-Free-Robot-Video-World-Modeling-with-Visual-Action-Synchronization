@@ -7,3 +7,4 @@ imageio
 imageio-ffmpeg
 numpy
 pillow
+pyyaml

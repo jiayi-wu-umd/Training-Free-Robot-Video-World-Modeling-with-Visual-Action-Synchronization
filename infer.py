@@ -159,8 +159,28 @@ def generate(pipe, image, render, mask, *, steps=40, guidance=3.5, shift=3.0,
     return pipe(**kwargs).frames[0]
 
 
+def load_config(path, parser):
+    """Read a YAML config whose keys are command-line options and return them as parser defaults."""
+    import yaml
+
+    with open(path, encoding="utf-8") as f:
+        cfg = yaml.safe_load(f) or {}
+    known = {a.dest for a in parser._actions}
+    out = {}
+    for key, value in cfg.items():
+        dest = key.replace("-", "_")
+        if dest == "sync":  # "sync: false" is the --no-sync switch
+            out["no_sync"] = not value
+        elif dest in known:
+            out[dest] = value
+        else:
+            parser.error(f"{path}: unknown option '{key}'")
+    return out
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument("--config", help="YAML file with option values (see configs/); command-line options win")
     p.add_argument("--image", required=True, help="real first frame")
     p.add_argument("--render", required=True, help="robot render video, aligned with the camera")
     p.add_argument("--mask", help="robot mask video (white = robot); default: non-white render pixels")
@@ -181,6 +201,11 @@ def main():
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--offload", action="store_true", help="keep idle sub-models on the CPU (less GPU memory)")
     p.add_argument("--save-target", help="also save the composite sync target to this path")
+    config = argparse.ArgumentParser(add_help=False)
+    config.add_argument("--config")
+    config_path = config.parse_known_args()[0].config
+    if config_path:
+        p.set_defaults(**load_config(config_path, p))
     args = p.parse_args()
 
     from diffusers import WanImageToVideoPipeline

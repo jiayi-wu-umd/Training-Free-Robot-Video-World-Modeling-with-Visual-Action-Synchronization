@@ -1,0 +1,37 @@
+variant,backbone,scope,units,kp_err_no_action,kp_err_ours,relative_reduction,ci95_lo,ci95_hi,p_value,delta_lpips,criterion_met
+ours,cosmos,DROID,97,7.4225,2.7294,0.6323,0.5512,0.7058,0.0001,-0.0393,yes
+ours,wan14b,DROID,97,13.2052,5.0696,0.6161,0.5251,0.6966,0.0001,-0.0401,yes
+ours,cosmos,HRDexDB-Robotiq,66,4.2365,4.3075,-0.0168,-0.0821,0.0407,0.57,0.0156,no
+ours,wan14b,HRDexDB-Robotiq,66,9.2070,4.9873,0.4583,0.2962,0.5884,0.0017,0.0007,yes
+ours,cosmos,Real world,98,12.6734,8.2617,0.3481,0.2773,0.4174,0.0001,-0.0021,yes
+ours,wan14b,Real world,98,13.1329,10.1191,0.2295,0.1463,0.3085,0.0001,-0.0208,yes
+ours,cosmos,T-Rex,100,2.7614,1.3826,0.4993,0.4284,0.5600,0.0001,-0.0402,yes
+ours,wan14b,T-Rex,100,5.8113,1.2829,0.7792,0.7189,0.8267,0.0001,-0.0418,yes
+ours,cosmos,HRDexDB-Allegro,97,8.5734,8.4793,0.0110,-0.0149,0.0402,0.44,0.0311,no
+ours,wan14b,HRDexDB-Allegro,97,12.9828,11.4625,0.1171,0.0624,0.1675,0.0004,-0.0159,yes
+ours,cosmos,Xp-Teleop,100,8.0917,4.4628,0.4485,0.3702,0.5213,0.0001,0.0027,yes
+ours,wan14b,Xp-Teleop,100,14.5960,4.7985,0.6712,0.6039,0.7293,0.0001,-0.0251,yes
+ours,cosmos,gripper (pooled),261,8.5884,5.2057,0.3939,0.3434,0.4437,0.0001,-0.0087,yes
+ours,wan14b,gripper (pooled),261,12.1670,6.9448,0.4292,0.3649,0.4908,0.0001,-0.0200,yes
+ours,cosmos,dexhand (pooled),297,6.4543,4.7375,0.2660,0.2218,0.3108,0.0001,-0.0025,yes
+ours,wan14b,dexhand (pooled),297,11.1113,5.7912,0.4788,0.4325,0.5229,0.0001,-0.0277,yes
+ours,cosmos,all six (pooled),558,7.4525,4.9565,0.3349,0.3003,0.3693,0.0001,-0.0056,yes
+ours,wan14b,all six (pooled),558,11.6051,6.3308,0.4545,0.4157,0.4918,0.0001,-0.0239,yes
+oursfast,cosmos,DROID,97,7.4225,3.4187,0.5394,0.4523,0.6190,0.0001,-0.0300,yes
+oursfast,wan14b,DROID,97,13.2052,6.9225,0.4758,0.3766,0.5726,0.0001,-0.0345,yes
+oursfast,cosmos,HRDexDB-Robotiq,66,4.2365,4.1217,0.0271,-0.0380,0.0940,0.41,0.0073,no
+oursfast,wan14b,HRDexDB-Robotiq,66,9.2070,5.9421,0.3546,0.1714,0.5006,0.0051,-0.0032,yes
+oursfast,cosmos,Real world,98,12.6734,8.9651,0.2926,0.2322,0.3528,0.0001,-0.0126,yes
+oursfast,wan14b,Real world,98,13.1329,11.3352,0.1369,0.0600,0.2092,0.0006,-0.0146,yes
+oursfast,cosmos,T-Rex,100,2.7614,1.5121,0.4524,0.3942,0.5075,0.0001,-0.0198,yes
+oursfast,wan14b,T-Rex,100,5.8113,1.5078,0.7405,0.6718,0.7949,0.0001,-0.0376,yes
+oursfast,cosmos,HRDexDB-Allegro,97,8.5734,8.5997,-0.0031,-0.0307,0.0245,0.82,0.0002,no
+oursfast,wan14b,HRDexDB-Allegro,97,12.9828,11.6892,0.0996,0.0455,0.1508,0.0016,-0.0045,no
+oursfast,cosmos,Xp-Teleop,100,8.0917,4.6132,0.4299,0.3502,0.4992,0.0001,-0.0030,yes
+oursfast,wan14b,Xp-Teleop,100,14.5960,4.9006,0.6643,0.5952,0.7249,0.0001,-0.0293,yes
+oursfast,cosmos,gripper (pooled),261,8.5884,5.6791,0.3388,0.2922,0.3849,0.0001,-0.0118,yes
+oursfast,wan14b,gripper (pooled),261,12.1670,8.3315,0.3152,0.2509,0.3787,0.0001,-0.0175,yes
+oursfast,cosmos,dexhand (pooled),297,6.4543,4.8710,0.2453,0.2029,0.2882,0.0001,-0.0076,yes
+oursfast,wan14b,dexhand (pooled),297,11.1113,5.9754,0.4622,0.4134,0.5084,0.0001,-0.0240,yes
+oursfast,cosmos,all six (pooled),558,7.4525,5.2490,0.2957,0.2635,0.3284,0.0001,-0.0097,yes
+oursfast,wan14b,all six (pooled),558,11.6051,7.0774,0.3901,0.3513,0.4287,0.0001,-0.0207,yes

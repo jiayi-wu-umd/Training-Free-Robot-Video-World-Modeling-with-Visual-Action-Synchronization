@@ -1,0 +1,99 @@
+method_a,method_b,metric,units,mean_diff_a_minus_b,ci95_lo,ci95_hi,p_value
+Ours-fast,No action,psnr,595,0.9323,0.8579,1.0049,0.0001
+Ours-fast,No action,ssim,595,0.0099,0.0090,0.0109,0.0001
+Ours-fast,No action,lpips,595,-0.0097,-0.0116,-0.0078,0.0001
+Ours-fast,No action,psnr_robot,595,1.4180,1.3039,1.5295,0.0001
+Ours-fast,No action,iou_ctrl,595,0.2316,0.2208,0.2428,0.0001
+Ours-fast,No action,nerr_ind,595,-10.3034,-10.7641,-9.8453,0.0001
+Ours-fast,No action,kp_err,558,-2.0881,-2.3811,-1.8074,0.0001
+Ours-fast,Composite only (no video model),psnr,595,1.2283,1.1337,1.3231,0.0001
+Ours-fast,Composite only (no video model),ssim,595,-0.0064,-0.0079,-0.0049,0.0001
+Ours-fast,Composite only (no video model),lpips,595,0.0055,0.0027,0.0083,0.0002
+Ours-fast,Composite only (no video model),psnr_robot,595,1.8539,1.7489,1.9608,0.0001
+Ours-fast,Composite only (no video model),iou_ctrl,595,-0.0921,-0.0991,-0.0850,0.0001
+Ours-fast,Composite only (no video model),nerr_ind,595,6.1032,5.8118,6.3850,0.0001
+Ours-fast,Composite only (no video model),kp_err,558,3.2543,2.9715,3.5433,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.5",psnr,595,1.0795,0.9869,1.1718,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.5",ssim,595,0.0014,-0.0000,0.0028,0.05
+Ours-fast,"SDEdit, sigma0 = 0.5",lpips,595,0.0030,0.0002,0.0057,0.034
+Ours-fast,"SDEdit, sigma0 = 0.5",psnr_robot,595,1.6181,1.5165,1.7217,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.5",iou_ctrl,595,-0.0786,-0.0851,-0.0718,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.5",nerr_ind,595,5.9401,5.6622,6.2097,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.5",kp_err,558,-1.6426,-1.8828,-1.4067,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.7",psnr,595,1.0018,0.9098,1.0935,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.7",ssim,595,0.0022,0.0008,0.0036,0.0017
+Ours-fast,"SDEdit, sigma0 = 0.7",lpips,595,0.0040,0.0013,0.0067,0.005
+Ours-fast,"SDEdit, sigma0 = 0.7",psnr_robot,595,1.5029,1.4007,1.6074,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.7",iou_ctrl,595,-0.0648,-0.0712,-0.0584,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.7",nerr_ind,595,5.1796,4.8996,5.4456,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.7",kp_err,558,-1.4468,-1.6794,-1.2155,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.9",psnr,595,0.8952,0.8044,0.9866,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.9",ssim,595,0.0058,0.0044,0.0071,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.9",lpips,595,0.0049,0.0022,0.0077,0.0006
+Ours-fast,"SDEdit, sigma0 = 0.9",psnr_robot,595,1.3669,1.2634,1.4704,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.9",iou_ctrl,595,-0.0241,-0.0305,-0.0177,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.9",nerr_ind,595,-0.9526,-1.2538,-0.6513,0.0001
+Ours-fast,"SDEdit, sigma0 = 0.9",kp_err,558,-0.8043,-1.0136,-0.5953,0.0001
+Ours-fast,RePaint-style replacement,psnr,595,0.3202,0.2656,0.3748,0.0001
+Ours-fast,RePaint-style replacement,ssim,595,-0.0018,-0.0025,-0.0012,0.0001
+Ours-fast,RePaint-style replacement,lpips,595,-0.0025,-0.0036,-0.0013,0.0001
+Ours-fast,RePaint-style replacement,psnr_robot,595,0.6739,0.6151,0.7330,0.0001
+Ours-fast,RePaint-style replacement,iou_ctrl,595,-0.0812,-0.0869,-0.0754,0.0001
+Ours-fast,RePaint-style replacement,nerr_ind,595,4.7314,4.4821,4.9744,0.0001
+Ours-fast,RePaint-style replacement,kp_err,558,-1.4856,-1.7224,-1.2459,0.0001
+Ours-fast,Synchronization without release,psnr,595,0.3193,0.2844,0.3540,0.0001
+Ours-fast,Synchronization without release,ssim,595,-0.0000,-0.0003,0.0003,0.89
+Ours-fast,Synchronization without release,lpips,595,-0.0030,-0.0035,-0.0024,0.0001
+Ours-fast,Synchronization without release,psnr_robot,595,0.5473,0.4972,0.5975,0.0001
+Ours-fast,Synchronization without release,iou_ctrl,595,-0.0668,-0.0711,-0.0623,0.0001
+Ours-fast,Synchronization without release,nerr_ind,595,4.3781,4.1593,4.5943,0.0001
+Ours-fast,Synchronization without release,kp_err,558,-1.3161,-1.5305,-1.1010,0.0001
+Ours,No action,psnr,595,0.9569,0.8714,1.0429,0.0001
+Ours,No action,ssim,595,0.0052,0.0040,0.0064,0.0001
+Ours,No action,lpips,595,-0.0054,-0.0077,-0.0032,0.0001
+Ours,No action,psnr_robot,595,1.6519,1.5317,1.7711,0.0001
+Ours,No action,iou_ctrl,595,0.2247,0.2137,0.2364,0.0001
+Ours,No action,nerr_ind,595,-9.6647,-10.1253,-9.2020,0.0001
+Ours,No action,kp_err,558,-2.3560,-2.6774,-2.0587,0.0001
+Ours,Composite only (no video model),psnr,595,1.2530,1.1518,1.3558,0.0001
+Ours,Composite only (no video model),ssim,595,-0.0112,-0.0128,-0.0096,0.0001
+Ours,Composite only (no video model),lpips,595,0.0098,0.0068,0.0129,0.0001
+Ours,Composite only (no video model),psnr_robot,595,2.0878,1.9688,2.2092,0.0001
+Ours,Composite only (no video model),iou_ctrl,595,-0.0989,-0.1060,-0.0919,0.0001
+Ours,Composite only (no video model),nerr_ind,595,6.7419,6.4264,7.0520,0.0001
+Ours,Composite only (no video model),kp_err,558,2.9864,2.7076,3.2696,0.0001
+Ours,"SDEdit, sigma0 = 0.5",psnr,595,1.1042,1.0047,1.2045,0.0001
+Ours,"SDEdit, sigma0 = 0.5",ssim,595,-0.0034,-0.0049,-0.0018,0.0001
+Ours,"SDEdit, sigma0 = 0.5",lpips,595,0.0073,0.0043,0.0103,0.0001
+Ours,"SDEdit, sigma0 = 0.5",psnr_robot,595,1.8520,1.7363,1.9699,0.0001
+Ours,"SDEdit, sigma0 = 0.5",iou_ctrl,595,-0.0854,-0.0922,-0.0787,0.0001
+Ours,"SDEdit, sigma0 = 0.5",nerr_ind,595,6.5789,6.2739,6.8850,0.0001
+Ours,"SDEdit, sigma0 = 0.5",kp_err,558,-1.9105,-2.1755,-1.6527,0.0001
+Ours,"SDEdit, sigma0 = 0.7",psnr,595,1.0265,0.9275,1.1273,0.0001
+Ours,"SDEdit, sigma0 = 0.7",ssim,595,-0.0025,-0.0040,-0.0010,0.0009
+Ours,"SDEdit, sigma0 = 0.7",lpips,595,0.0083,0.0054,0.0113,0.0001
+Ours,"SDEdit, sigma0 = 0.7",psnr_robot,595,1.7368,1.6221,1.8547,0.0001
+Ours,"SDEdit, sigma0 = 0.7",iou_ctrl,595,-0.0716,-0.0785,-0.0650,0.0001
+Ours,"SDEdit, sigma0 = 0.7",nerr_ind,595,5.8183,5.5081,6.1210,0.0001
+Ours,"SDEdit, sigma0 = 0.7",kp_err,558,-1.7147,-1.9681,-1.4621,0.0001
+Ours,"SDEdit, sigma0 = 0.9",psnr,595,0.9198,0.8233,1.0144,0.0001
+Ours,"SDEdit, sigma0 = 0.9",ssim,595,0.0010,-0.0005,0.0025,0.19
+Ours,"SDEdit, sigma0 = 0.9",lpips,595,0.0092,0.0063,0.0122,0.0001
+Ours,"SDEdit, sigma0 = 0.9",psnr_robot,595,1.6008,1.4934,1.7081,0.0001
+Ours,"SDEdit, sigma0 = 0.9",iou_ctrl,595,-0.0309,-0.0375,-0.0244,0.0001
+Ours,"SDEdit, sigma0 = 0.9",nerr_ind,595,-0.3138,-0.6421,0.0162,0.061
+Ours,"SDEdit, sigma0 = 0.9",kp_err,558,-1.0722,-1.2916,-0.8529,0.0001
+Ours,RePaint-style replacement,psnr,595,0.3448,0.2752,0.4145,0.0001
+Ours,RePaint-style replacement,ssim,595,-0.0066,-0.0075,-0.0057,0.0001
+Ours,RePaint-style replacement,lpips,595,0.0018,0.0001,0.0036,0.036
+Ours,RePaint-style replacement,psnr_robot,595,0.9078,0.8229,0.9942,0.0001
+Ours,RePaint-style replacement,iou_ctrl,595,-0.0880,-0.0942,-0.0818,0.0001
+Ours,RePaint-style replacement,nerr_ind,595,5.3701,5.0795,5.6583,0.0001
+Ours,RePaint-style replacement,kp_err,558,-1.7535,-2.0229,-1.4869,0.0001
+Ours,Synchronization without release,psnr,595,0.3439,0.2869,0.4029,0.0001
+Ours,Synchronization without release,ssim,595,-0.0048,-0.0055,-0.0041,0.0001
+Ours,Synchronization without release,lpips,595,0.0013,-0.0000,0.0027,0.059
+Ours,Synchronization without release,psnr_robot,595,0.7812,0.6984,0.8654,0.0001
+Ours,Synchronization without release,iou_ctrl,595,-0.0736,-0.0787,-0.0685,0.0001
+Ours,Synchronization without release,nerr_ind,595,5.0169,4.7471,5.2863,0.0001
+Ours,Synchronization without release,kp_err,558,-1.5840,-1.8356,-1.3360,0.0001
