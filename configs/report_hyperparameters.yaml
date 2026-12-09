@@ -1,4 +1,4 @@
-# Every hyperparameter of the report (Table 21, "Hyperparameters"), for reference.
+# Every hyperparameter of the report (the hyperparameter table in Appendix B), for reference.
 # The control hyperparameters are identical for all six sets and both backbones.
 # infer.py implements the "render_target" and "synchronization.ours_fast" blocks on Wan2.2-I2V-A14B;
 # the selection of Ours and the Cosmos3-Nano integration are described in Appendix A of the report.
