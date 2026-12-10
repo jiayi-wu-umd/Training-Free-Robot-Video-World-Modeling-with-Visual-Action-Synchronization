@@ -7,7 +7,8 @@ sampling time. No weight is trained or updated.
         --prompt "A fixed camera view of a robot arm picking up the cup." --out out.mp4
 
 This code implements the synchronization-only variant (Ours-fast in the report) on
-Wan2.2-I2V-A14B through diffusers. Geometry-based selection is not included.
+Wan2.2-I2V-A14B through diffusers. The Cosmos3-Nano code, with geometry-based selection,
+is in cosmos3/.
 """
 import argparse
 import inspect

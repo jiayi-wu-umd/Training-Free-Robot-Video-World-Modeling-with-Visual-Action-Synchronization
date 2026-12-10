@@ -16,8 +16,10 @@ Given a real first frame and a render of the robot for every future frame, the s
 `lambda_k` is 1 for the first 45% of the steps and falls linearly to 0 at 75%.
 After that the model draws the robot by itself, so the output is not a copy of the render.
 
-This code covers the synchronization-only variant (*Ours-fast* in the report) on Wan2.2-I2V-A14B.
-It does not include geometry-based selection, vacated-region handling, or the Cosmos3-Nano backbone.
+The repository has two parts:
+
+- `infer.py` is a self-contained implementation of the synchronization-only variant (*Ours-fast* in the report) on Wan2.2-I2V-A14B through diffusers. The sections below describe it.
+- [`cosmos3/`](cosmos3/) holds the research code for the Cosmos3-Nano backbone: synchronization and geometry-based selection (*Ours-fast* and *Ours*). It has its own README.
 
 ## Install
 
@@ -136,6 +138,7 @@ Both run on a CPU in seconds.
 | File | Content |
 |---|---|
 | `infer.py` | The sampler (`SyncScheduler`), mask and target construction, and the command line. |
+| `cosmos3/` | Research code for Cosmos3-Nano: synchronized sampler, geometry-based selection, backbone adapters. |
 | `evaluate.py` | Fidelity metrics of a clip and the paired bootstrap. |
 | `configs/` | Configuration files. |
 | `results/` | Result tables and the numbers behind them. |
